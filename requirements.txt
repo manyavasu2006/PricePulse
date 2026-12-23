@@ -1,0 +1,6 @@
+streamlit>=1.50
+curl_cffi
+beautifulsoup4
+pandas
+numpy
+requests
